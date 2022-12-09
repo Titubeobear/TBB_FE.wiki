@@ -22,7 +22,7 @@
 
 ## 2. Link ✔
  - 회의록
-   - 첫번째 회의록 : 
+   - [첫번째 회의록](https://github.com/Titubeobear/demo-repository/wiki/20221208_%ED%9A%8C%EC%9D%98%EB%A1%9D---%EC%B2%AB-%ED%9A%8C%EC%9D%98) 
  - 에러정리
    - 문제해결 : 
 <br>
