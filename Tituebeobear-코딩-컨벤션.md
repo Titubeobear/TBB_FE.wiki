@@ -5,17 +5,17 @@
 ### 1. **Naming Convention**
 
 - **폴더 이름, 변수명 - lowerCamelCase**
-    1. mainPage (0)
-    2. MainPage (x)
-    3. main_page (x)
+    - mainPage (0)
+    - MainPage (x)
+    - main_page (x)
 - **파일 이름**
     - 컴포넌트 파일 이름 - **PascalCase**
-        1. ButtonComponent (0)
-        2. buttonComponent, buttoncomponent(x)
-        3. button_component (x)
+        - ButtonComponent (0)
+        - buttonComponent, buttoncomponent(x)
+        - button_component (x)
     - 컴포넌트 아닌 파일 이름 - **lowerCamelCase**
-        1. mentorPages (0)
-        2. MentorPages, mentor_pages (x)
+        - mentorPages (0)
+        - MentorPages, mentor_pages (x)
 
 ### 2. 개발툴 세팅
 
